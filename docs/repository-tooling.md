@@ -201,10 +201,13 @@ Published:
 
 - `second-brain-stack`: `b2caf4f`, graph and docs on `main`.
 - `second-brain-backend`: `3311a0d`, graph and docs on `main`.
+- `second-brain-shell`: `ddcee6d`, 83-node graph and docs on `main`.
+- `pi-extensible-workflows`: `9606acc` plus `6aff263`, external-graph docs and worktree/graphify-out ignores on `main`. The 5.7 MB generated graph is intentionally not tracked.
 
 Prepared but blocked:
 
-- `cliproxy-store`: local Graphify files remain uncommitted; local branch is 4 commits ahead and 1 behind `origin/main` after a remote force-update.
+- `cliproxy-store`: local Graphify files remain uncommitted; local branch is 4 commits ahead and 1 behind `origin/main` after a remote force-update. Commits `f85603c`, `bd9c15f` and `9beadb3` touch `auths/*.json`; do not publish without credential rotation and history sanitization.
+- `apt-basilicata-osservatorio-automation`: GGA-linked commit plus safe `docs/agents/*.md`, new `docs/graphify.md` and 134-node graph are staged but uncommitted. Commit blocked by GGA provider usage limit, not by code findings.
 
 Other selected family repositories have external graphs but were not modified or published because they had dirty trees, non-main branches, untracked worktrees, local commits ahead of remote, or no usable upstream tracking. Recheck them individually before adopting Graphify.
 
